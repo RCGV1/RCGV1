@@ -25,7 +25,7 @@ If you use one of my tools, [**sponsor me on GitHub**](https://github.com/sponso
 ### GitHub activity
 
 <p align="center">
-  <img width="436" src="https://github-readme-stats.vercel.app/api?username=RCGV1&amp;include_all_commits=true&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0c2137&amp;title_color=8df5d4&amp;icon_color=ffcf86&amp;text_color=f4f7fa&amp;card_width=495" alt="GitHub stats including stars, commits and pull requests">
+  <img width="436" src="https://github-readme-stats.vercel.app/api?username=RCGV1&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0c2137&amp;title_color=8df5d4&amp;icon_color=ffcf86&amp;text_color=f4f7fa&amp;card_width=495" alt="GitHub stats including stars, commits and pull requests">
   <img width="353" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RCGV1&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;bg_color=0c2137&amp;title_color=8df5d4&amp;text_color=f4f7fa&amp;card_width=390" alt="Most used languages">
   <br>
   <img width="495" src="https://streak-stats.demolab.com/?user=RCGV1&amp;hide_border=true&amp;background=0C2137&amp;ring=8DF5D4&amp;fire=FFCF86&amp;currStreakNum=F4F7FA&amp;sideNums=F4F7FA&amp;currStreakLabel=8DF5D4&amp;sideLabels=8DF5D4&amp;dates=BED1E1&amp;stroke=32516D" alt="Current and longest contribution streaks">
